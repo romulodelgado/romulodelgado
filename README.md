@@ -6,7 +6,10 @@ Marketing teams are getting smaller and the job keeps getting bigger. At Uber I 
 
 ## Start here
 
-- [brand-context](https://github.com/romulodelgado/brand-context): one file that tells an AI model how your brand looks and sounds. A template, a filled example, three prompts and a 20-point eval.
+Two kits, both for people who do not code. Each one I ran on my own work before publishing.
+
+- [brand-context](https://github.com/romulodelgado/brand-context): your brand rules in one file, read by people as a page and by AI as text. A template, a questionnaire that asks which formats you need, a filled example, three prompts and a 20-point eval.
+- [context-housekeeping](https://github.com/romulodelgado/context-housekeeping): a monthly cleaning routine for the folder your AI reads. 15 practices borrowed from software engineering, one skill, no code.
 
 More repositories are on the way.
 
